@@ -1,11 +1,12 @@
 {
-  "*": {
+  ".": {
     "bulei": [
       "课程"
     ],
     "canon": [
       "索达吉堪布全集"
     ],
+    "id": "nce7daa7f44d14de6",
     "kind": [
       "论/论释"
     ],
@@ -19,8 +20,29 @@
     ]
   },
   "list": [
-    {"name": "沙弥五十颂释科判.map.json", "index_content": "off", "kind": ["科判"]},
-    {"name": "沙弥五十颂.md", "person": ["龙树菩萨", "索达吉堪布"]},
-    {"name": "沙弥五十颂讲解.md", "person": ["麦彭仁波切", "索达吉堪布"]}
+    {
+      "id": "na76b442a85bb04d6",
+      "index_content": "off",
+      "kind": [
+        "科判"
+      ],
+      "name": "沙弥五十颂释科判.map.json"
+    },
+    {
+      "id": "n30d76d50c4ec136f",
+      "name": "沙弥五十颂.md",
+      "person": [
+        "龙树菩萨",
+        "索达吉堪布"
+      ]
+    },
+    {
+      "id": "n3c9a485f4b4cbd71",
+      "name": "沙弥五十颂讲解.md",
+      "person": [
+        "麦彭仁波切",
+        "索达吉堪布"
+      ]
+    }
   ]
 }

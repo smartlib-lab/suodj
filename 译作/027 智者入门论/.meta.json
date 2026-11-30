@@ -1,11 +1,12 @@
 {
-  "*": {
+  ".": {
     "bulei": [
       "译作"
     ],
     "canon": [
       "索达吉堪布全集"
     ],
+    "id": "nd8e7e8d26d6d7b01",
     "kind": [
       "论"
     ],
@@ -18,18 +19,57 @@
     ]
   },
   "list": [
-    {"name": "智者入门论颂词.md"},
-    {"name": "第一 蕴.md"},
-    {"name": "第二 界.md"},
-    {"name": "第三 处.md"},
-    {"name": "第四 缘起.md"},
-    {"name": "第五 处非处.md"},
-    {"name": "第六 根.md"},
-    {"name": "第七 时.md"},
-    {"name": "第八 四谛.md"},
-    {"name": "第九 乘.md"},
-    {"name": "第十 有为无为.md"},
-    {"name": "附一 四法印.md"},
-    {"name": "附二 四无碍解.md"}
+    {
+      "id": "n1b38a492f3958c89",
+      "name": "智者入门论颂词.md"
+    },
+    {
+      "id": "n6fbf4947b67ebdb3",
+      "name": "第一 蕴.md"
+    },
+    {
+      "id": "n9673f5464ce69f82",
+      "name": "第二 界.md"
+    },
+    {
+      "id": "n09adffb03a615518",
+      "name": "第三 处.md"
+    },
+    {
+      "id": "na8de9dcd0b1edd46",
+      "name": "第四 缘起.md"
+    },
+    {
+      "id": "nc5ffb88a2fd2d446",
+      "name": "第五 处非处.md"
+    },
+    {
+      "id": "n23c57312b4f2a2ac",
+      "name": "第六 根.md"
+    },
+    {
+      "id": "nb9d95bffc6fddf76",
+      "name": "第七 时.md"
+    },
+    {
+      "id": "n8dbe6379f72db85b",
+      "name": "第八 四谛.md"
+    },
+    {
+      "id": "n184c794e6e1c197d",
+      "name": "第九 乘.md"
+    },
+    {
+      "id": "n35fa6df7ca8604fb",
+      "name": "第十 有为无为.md"
+    },
+    {
+      "id": "n2de5ac1e67f80a04",
+      "name": "附一 四法印.md"
+    },
+    {
+      "id": "nf87d3de1c1af080d",
+      "name": "附二 四无碍解.md"
+    }
   ]
 }

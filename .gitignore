@@ -1,0 +1,5 @@
+# Smart Library：本机的个人数据与回收站，不随仓库共享
+.smart-library/meta.json
+.smart-library/trash*
+.smart-library/.*.tmp
+..meta.json.*.tmp

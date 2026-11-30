@@ -1,11 +1,12 @@
 {
-  "*": {
+  ".": {
     "bulei": [
       "译作"
     ],
     "canon": [
       "索达吉堪布全集"
     ],
+    "id": "n890d859b6107b85d",
     "kind": [
       "论"
     ],
@@ -18,19 +19,71 @@
     ]
   },
   "list": [
-    {"name": "序.md", "kind": ["序"], "org": "译者于喇荣五明佛学院"},
-    {"name": "新版序.md", "date": "2011-08-26"},
-    {"name": "光明藏论科判.map.json", "index_content": "off", "kind": ["科判"]},
-    {"name": "见解.md"},
-    {"name": "等持.md"},
-    {"name": "行为.md"},
-    {"name": "坛城.md"},
-    {"name": "灌顶.md"},
-    {"name": "誓言.md"},
-    {"name": "修行.md"},
-    {"name": "供养.md"},
-    {"name": "事业.md"},
-    {"name": "手印.md"},
-    {"name": "咒语.md", "date": "2011-08-28"}
+    {
+      "id": "n17340a498660ca2d",
+      "kind": [
+        "序"
+      ],
+      "name": "序.md",
+      "org": "译者于喇荣五明佛学院"
+    },
+    {
+      "date": "2011-08-26",
+      "id": "n65bf330951ffb981",
+      "name": "新版序.md"
+    },
+    {
+      "id": "n7d47992098d11049",
+      "index_content": "off",
+      "kind": [
+        "科判"
+      ],
+      "name": "光明藏论科判.map.json"
+    },
+    {
+      "id": "n4e9eb0ea1a2f337b",
+      "name": "见解.md"
+    },
+    {
+      "id": "nff4031f35d461d01",
+      "name": "等持.md"
+    },
+    {
+      "id": "n31861e396e2ff806",
+      "name": "行为.md"
+    },
+    {
+      "id": "ne50dae65e068de44",
+      "name": "坛城.md"
+    },
+    {
+      "id": "n47d045e2d78aedd9",
+      "name": "灌顶.md"
+    },
+    {
+      "id": "n33e56913f2ed903e",
+      "name": "誓言.md"
+    },
+    {
+      "id": "nd7bb785773e7f583",
+      "name": "修行.md"
+    },
+    {
+      "id": "na2fd37824aad662b",
+      "name": "供养.md"
+    },
+    {
+      "id": "ne9b4da380dda8f04",
+      "name": "事业.md"
+    },
+    {
+      "id": "n2fd8048e28d4c67d",
+      "name": "手印.md"
+    },
+    {
+      "date": "2011-08-28",
+      "id": "na8274b0067ac6146",
+      "name": "咒语.md"
+    }
   ]
 }

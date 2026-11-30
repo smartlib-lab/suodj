@@ -1,11 +1,12 @@
 {
-  "*": {
+  ".": {
     "bulei": [
       "课程"
     ],
     "canon": [
       "索达吉堪布全集"
     ],
+    "id": "nc16f512d0adc2041",
     "kind": [
       "论/论释"
     ],
@@ -18,50 +19,189 @@
     ]
   },
   "list": [
-    {"name": "第1课.md", "person": ["班玛旺嘉尊者", "索达吉堪布"]},
-    {"name": "第2课.md"},
-    {"name": "第3课.md"},
-    {"name": "第4课.md"},
-    {"name": "第5课.md"},
-    {"name": "第6课.md"},
-    {"name": "第7课.md"},
-    {"name": "第8课.md"},
-    {"name": "第9课.md"},
-    {"name": "第10课.md"},
-    {"name": "第11课.md"},
-    {"name": "第12课.md"},
-    {"name": "第13课.md"},
-    {"name": "第14课.md"},
-    {"name": "第15课.md"},
-    {"name": "第16课.md"},
-    {"name": "第17课.md"},
-    {"name": "第18课.md"},
-    {"name": "第19课.md"},
-    {"name": "第20课.md"},
-    {"name": "第21课.md"},
-    {"name": "第22课.md"},
-    {"name": "第23课.md"},
-    {"name": "第24课.md"},
-    {"name": "第25课.md"},
-    {"name": "第26课.md"},
-    {"name": "第27课.md"},
-    {"name": "第28课.md"},
-    {"name": "第29课.md"},
-    {"name": "第30课.md"},
-    {"name": "第31课.md"},
-    {"name": "第32课.md"},
-    {"name": "第33课.md"},
-    {"name": "第34课.md"},
-    {"name": "第35课.md"},
-    {"name": "第36课.md"},
-    {"name": "第37课.md"},
-    {"name": "第38课.md"},
-    {"name": "第39课.md"},
-    {"name": "第40课.md"},
-    {"name": "第41课.md"},
-    {"name": "第42课.md"},
-    {"name": "第43课.md"},
-    {"name": "第44课.md"},
-    {"name": "第45课.md"}
+    {
+      "id": "na4976cdcd74ea6d2",
+      "name": "第1课.md",
+      "person": [
+        "班玛旺嘉尊者",
+        "索达吉堪布"
+      ]
+    },
+    {
+      "id": "n90935823fa10db63",
+      "name": "第2课.md"
+    },
+    {
+      "id": "n675df54b70d61230",
+      "name": "第3课.md"
+    },
+    {
+      "id": "n37913091f4b5d429",
+      "name": "第4课.md"
+    },
+    {
+      "id": "n13af72d3aa31fc6e",
+      "name": "第5课.md"
+    },
+    {
+      "id": "n626f72a96ae7f27f",
+      "name": "第6课.md"
+    },
+    {
+      "id": "na90ae04cb7e2dc8c",
+      "name": "第7课.md"
+    },
+    {
+      "id": "n9f1299006acf1c05",
+      "name": "第8课.md"
+    },
+    {
+      "id": "nd49511fb009b40fa",
+      "name": "第9课.md"
+    },
+    {
+      "id": "nad17c2655be7226e",
+      "name": "第10课.md"
+    },
+    {
+      "id": "nd0f98023a66afa29",
+      "name": "第11课.md"
+    },
+    {
+      "id": "n42732fde6998028c",
+      "name": "第12课.md"
+    },
+    {
+      "id": "nfbd7c23b1c9d187f",
+      "name": "第13课.md"
+    },
+    {
+      "id": "n3dffbc6e8903ccd2",
+      "name": "第14课.md"
+    },
+    {
+      "id": "n98d0272bc737cf9d",
+      "name": "第15课.md"
+    },
+    {
+      "id": "n00c644dd228b3830",
+      "name": "第16课.md"
+    },
+    {
+      "id": "n29fba7b5abc60163",
+      "name": "第17课.md"
+    },
+    {
+      "id": "n61944127756cbe76",
+      "name": "第18课.md"
+    },
+    {
+      "id": "n1f0f61e15fcc3a91",
+      "name": "第19课.md"
+    },
+    {
+      "id": "naeeb4a7c91d98e45",
+      "name": "第20课.md"
+    },
+    {
+      "id": "n9c0be59e4438613a",
+      "name": "第21课.md"
+    },
+    {
+      "id": "nb1b244a4fbfe150b",
+      "name": "第22课.md"
+    },
+    {
+      "id": "nf6238d91a009af18",
+      "name": "第23课.md"
+    },
+    {
+      "id": "n9ad4bb759f66a8d1",
+      "name": "第24课.md"
+    },
+    {
+      "id": "n8c3cc53904718fb6",
+      "name": "第25课.md"
+    },
+    {
+      "id": "nb0cff2178d6325c7",
+      "name": "第26课.md"
+    },
+    {
+      "id": "n73491046ef37cd34",
+      "name": "第27课.md"
+    },
+    {
+      "id": "n0f4089163c8d1bdd",
+      "name": "第28课.md"
+    },
+    {
+      "id": "n3136eb509ff39b12",
+      "name": "第29课.md"
+    },
+    {
+      "id": "n7246231d4f981bc8",
+      "name": "第30课.md"
+    },
+    {
+      "id": "n9649635dc93831fb",
+      "name": "第31课.md"
+    },
+    {
+      "id": "n99e161bef7ec06aa",
+      "name": "第32课.md"
+    },
+    {
+      "id": "n6bd7f146536293f5",
+      "name": "第33课.md"
+    },
+    {
+      "id": "nd1ee1777f8c8a2e4",
+      "name": "第34课.md"
+    },
+    {
+      "id": "nbb816829f0323af7",
+      "name": "第35课.md"
+    },
+    {
+      "id": "n140e17095fb29f66",
+      "name": "第36课.md"
+    },
+    {
+      "id": "n4e69642297af9a01",
+      "name": "第37课.md"
+    },
+    {
+      "id": "n7ec7e2a445989a60",
+      "name": "第38课.md"
+    },
+    {
+      "id": "n2e002e20c5f9ffd3",
+      "name": "第39课.md"
+    },
+    {
+      "id": "nafeb308bda0e6f67",
+      "name": "第40课.md"
+    },
+    {
+      "id": "n6b1746005ba98a54",
+      "name": "第41课.md"
+    },
+    {
+      "id": "nc504129bc8c2faf1",
+      "name": "第42课.md"
+    },
+    {
+      "id": "n0d98edb6c6685f56",
+      "name": "第43课.md"
+    },
+    {
+      "id": "ne0f0cf8de083222b",
+      "name": "第44课.md"
+    },
+    {
+      "id": "n44a8545e9670df38",
+      "name": "第45课.md"
+    }
   ]
 }

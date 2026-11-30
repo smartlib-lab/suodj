@@ -1,11 +1,12 @@
 {
-  "*": {
+  ".": {
     "bulei": [
       "译作"
     ],
     "canon": [
       "索达吉堪布全集"
     ],
+    "id": "n32734938b1099a0a",
     "kind": [
       "经"
     ],
@@ -19,39 +20,146 @@
     ]
   },
   "list": [
-    {"name": "序.md", "date": "2025-12-26", "kind": ["序"]},
-    {"name": "无常品.md"},
-    {"name": "爱欲品.md"},
-    {"name": "渴爱品.md"},
-    {"name": "不放逸品.md"},
-    {"name": "爱著品.md"},
-    {"name": "戒律品.md"},
-    {"name": "善行品.md"},
-    {"name": "言语品.md"},
-    {"name": "业品.md"},
-    {"name": "信心品.md"},
-    {"name": "沙门品.md"},
-    {"name": "道品.md"},
-    {"name": "恭敬品.md"},
-    {"name": "嗔恨品.md"},
-    {"name": "正念品.md"},
-    {"name": "杂品.md"},
-    {"name": "水品.md"},
-    {"name": "花品.md"},
-    {"name": "马品.md"},
-    {"name": "嗔怒品.md"},
-    {"name": "如来品.md"},
-    {"name": "听闻品.md"},
-    {"name": "我品.md"},
-    {"name": "比较品.md"},
-    {"name": "友伴品.md"},
-    {"name": "涅槃品.md"},
-    {"name": "见品.md"},
-    {"name": "恶品.md"},
-    {"name": "对应品.md"},
-    {"name": "安乐品.md"},
-    {"name": "心品.md"},
-    {"name": "比丘品.md"},
-    {"name": "梵志品.md", "date": "2025-11-26"}
+    {
+      "date": "2025-12-26",
+      "id": "na819fe78503e3594",
+      "kind": [
+        "序"
+      ],
+      "name": "序.md"
+    },
+    {
+      "id": "nfd8bbaba271bb441",
+      "name": "无常品.md"
+    },
+    {
+      "id": "n48b3568a12af8277",
+      "name": "爱欲品.md"
+    },
+    {
+      "id": "n7eefd17324800ff9",
+      "name": "渴爱品.md"
+    },
+    {
+      "id": "n6330b3d66cac2e17",
+      "name": "不放逸品.md"
+    },
+    {
+      "id": "n52b965820f02050b",
+      "name": "爱著品.md"
+    },
+    {
+      "id": "n900b0caac724edd5",
+      "name": "戒律品.md"
+    },
+    {
+      "id": "n5a4219ebba37dc3f",
+      "name": "善行品.md"
+    },
+    {
+      "id": "n61569188924020ad",
+      "name": "言语品.md"
+    },
+    {
+      "id": "n61052f75834bc291",
+      "name": "业品.md"
+    },
+    {
+      "id": "nc1e01ec968074600",
+      "name": "信心品.md"
+    },
+    {
+      "id": "n70fe7ca63c5fb414",
+      "name": "沙门品.md"
+    },
+    {
+      "id": "nc25ec73501539480",
+      "name": "道品.md"
+    },
+    {
+      "id": "n12dedbbc4f032456",
+      "name": "恭敬品.md"
+    },
+    {
+      "id": "n457e79fb711d1482",
+      "name": "嗔恨品.md"
+    },
+    {
+      "id": "n45f41593c413cfd8",
+      "name": "正念品.md"
+    },
+    {
+      "id": "n4f7999ac854d963a",
+      "name": "杂品.md"
+    },
+    {
+      "id": "n2eb1752bf1c813cd",
+      "name": "水品.md"
+    },
+    {
+      "id": "nb4736fd822b4a81e",
+      "name": "花品.md"
+    },
+    {
+      "id": "n1017cc2c08cfdb95",
+      "name": "马品.md"
+    },
+    {
+      "id": "nc16f7c41c4535871",
+      "name": "嗔怒品.md"
+    },
+    {
+      "id": "nbe775cc891f29b30",
+      "name": "如来品.md"
+    },
+    {
+      "id": "n92e5d05a780d0f69",
+      "name": "听闻品.md"
+    },
+    {
+      "id": "n41fcde53f94a3332",
+      "name": "我品.md"
+    },
+    {
+      "id": "n02ad949b616b0ee9",
+      "name": "比较品.md"
+    },
+    {
+      "id": "nf9f998f55af3ab9e",
+      "name": "友伴品.md"
+    },
+    {
+      "id": "n20a512687a83b744",
+      "name": "涅槃品.md"
+    },
+    {
+      "id": "n8fda1127adfc7e6b",
+      "name": "见品.md"
+    },
+    {
+      "id": "na8d57b49f65e99f2",
+      "name": "恶品.md"
+    },
+    {
+      "id": "n9d8ac45324727d3d",
+      "name": "对应品.md"
+    },
+    {
+      "id": "nc616f08707f234fe",
+      "name": "安乐品.md"
+    },
+    {
+      "id": "n7b270cfae0747dca",
+      "name": "心品.md"
+    },
+    {
+      "id": "n5a2482a75a6aaa9e",
+      "name": "比丘品.md"
+    },
+    {
+      "date": "2025-11-26",
+      "id": "n26b4c171e8ad5ec1",
+      "name": "梵志品.md"
+    }
   ]
 }

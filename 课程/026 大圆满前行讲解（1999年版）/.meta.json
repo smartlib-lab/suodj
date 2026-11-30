@@ -1,11 +1,12 @@
 {
-  "*": {
+  ".": {
     "bulei": [
       "课程"
     ],
     "canon": [
       "索达吉堪布全集"
     ],
+    "id": "n0304e5d6706bf47d",
     "kind": [
       "论/论释"
     ],
@@ -19,28 +20,102 @@
     ]
   },
   "list": [
-    {"name": "第1课.md", "person": ["华智仁波切", "郭元兴", "索达吉堪布"]},
-    {"name": "第2课.md"},
-    {"name": "第3课.md"},
-    {"name": "第4课.md"},
-    {"name": "第5课.md"},
-    {"name": "第6课.md"},
-    {"name": "第7课.md"},
-    {"name": "第8课.md"},
-    {"name": "第9课.md"},
-    {"name": "第10课.md"},
-    {"name": "第11课.md"},
-    {"name": "第12课.md"},
-    {"name": "第13课.md"},
-    {"name": "第14课.md"},
-    {"name": "第15课.md"},
-    {"name": "第16课.md"},
-    {"name": "第17课.md"},
-    {"name": "第18课.md"},
-    {"name": "第19课.md"},
-    {"name": "第20课.md"},
-    {"name": "第21课.md"},
-    {"name": "第22课.md"},
-    {"name": "第23课.md"}
+    {
+      "id": "n8da0e9ec73ef6c9e",
+      "name": "第1课.md",
+      "person": [
+        "华智仁波切",
+        "郭元兴",
+        "索达吉堪布"
+      ]
+    },
+    {
+      "id": "n944df57218c005ef",
+      "name": "第2课.md"
+    },
+    {
+      "id": "n47adea5b09c5753c",
+      "name": "第3课.md"
+    },
+    {
+      "id": "nf6e4878586621a0d",
+      "name": "第4课.md"
+    },
+    {
+      "id": "nf81f63776d0c7ac2",
+      "name": "第5课.md"
+    },
+    {
+      "id": "n6ba3ea7171f3e553",
+      "name": "第6课.md"
+    },
+    {
+      "id": "n8b6dafd6364a2be0",
+      "name": "第7课.md"
+    },
+    {
+      "id": "n5b0f315488612b81",
+      "name": "第8课.md"
+    },
+    {
+      "id": "n73d249e25ab218e6",
+      "name": "第9课.md"
+    },
+    {
+      "id": "n2717c2e0ef97d852",
+      "name": "第10课.md"
+    },
+    {
+      "id": "naeb0937a11584d1d",
+      "name": "第11课.md"
+    },
+    {
+      "id": "n16a6b12b6cabb5b0",
+      "name": "第12课.md"
+    },
+    {
+      "id": "n70da0322b12ed2e3",
+      "name": "第13课.md"
+    },
+    {
+      "id": "na0d7b82b57020bee",
+      "name": "第14课.md"
+    },
+    {
+      "id": "n17d7db90abd3cba9",
+      "name": "第15课.md"
+    },
+    {
+      "id": "n2b8b3650d02c0e0c",
+      "name": "第16课.md"
+    },
+    {
+      "id": "n6f7e838405925bff",
+      "name": "第17课.md"
+    },
+    {
+      "id": "nec4c12292fcc887a",
+      "name": "第18课.md"
+    },
+    {
+      "id": "n2192ef0483184d85",
+      "name": "第19课.md"
+    },
+    {
+      "id": "nfd48ba4979c71f99",
+      "name": "第20课.md"
+    },
+    {
+      "id": "n76daf44ad2e0655e",
+      "name": "第21课.md"
+    },
+    {
+      "id": "ncea4d55328469baf",
+      "name": "第22课.md"
+    },
+    {
+      "id": "n363bec6332f9dcfc",
+      "name": "第23课.md"
+    }
   ]
 }
